@@ -1,4 +1,4 @@
-# Hi, I'm Charlotte 👋
+# Hi, I'm Charlotte 
 
 From my first keyboard to real-world code.  
 I'm a creative software developer with a passion for human-centered, thoughtful solutions.
