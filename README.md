@@ -1,12 +1,12 @@
 # Hi, I'm Charlotte 👋
 
-From my first keyboard to real-world code –  
+From my first keyboard to real-world code.  
 I'm a creative software developer with a passion for human-centered, thoughtful solutions.
 
 ---
 
 <img src="./me_as_kid.jpg" alt="Me as a kid at the computer" width="400"/>
-*My journey began young – with a keyboard, a smile, and my grandma beside me.*
+*My journey began young with a keyboard, a smile, and my grandma beside me.*
 
 ---
 
